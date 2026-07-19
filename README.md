@@ -45,8 +45,8 @@
 <p align="center">
   <a href="https://linkedin.com/in/mallikarjuna-kanal"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/MKanal2003"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://hub.docker.com/u/mkanal"><img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Hub"></a>
-  <a href="mailto:mallikarjuna.kanal@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://app.docker.com/accounts/arjunak"><img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Hub"></a>
+  <a href="mailto:mkanal223@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <!-- ================================================================ -->
