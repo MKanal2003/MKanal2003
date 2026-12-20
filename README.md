@@ -16,7 +16,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mallikarjuna-kanal)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MKanal2003)
 [![Docker Hub](https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/u/mkanal)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mkanal223@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mkanal2023@gmail.com)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=900&color=00D9FF&center=true&vCenter=true&width=680&lines=DevOps+Engineer+%40+TCS;Docker+%7C+Kubernetes+%7C+Helm+%7C+Jenkins;AWS+%7C+Azure+%7C+GCP+%7C+Terraform;Observability+%26+Automated+Delivery" alt="Typing animation">
 
